@@ -1,0 +1,17 @@
+{
+  "name": "John Pork Coin",
+  "symbol": "JPC",
+  "description": "Back from the dead, rugged, scammed but never beat — buy and hold, John Pork WILL WIN.",
+  "image": "https://raw.githubusercontent.com/micxael108/meta-data-jpg/main/john_pork.jpg.jpg",
+  "external_url": "https://johnporkcoin.com",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/micxael108/meta-data-jpg/main/john_pork.jpg.jpg",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  },
+  "seller_fee_basis_points": 0
+}
